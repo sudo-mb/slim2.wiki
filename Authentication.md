@@ -4,7 +4,7 @@ http://localhost:82/slim2/public/getauthtoken
 
 It will give token in json response as:  
     {  
-         "token" : "<sometokenstringvalue>"  
+         "token" : "................"  
     }  
 
 ## Now this token has to be send in the "Authorization" header of each request as:
